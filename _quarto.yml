@@ -37,3 +37,5 @@ format:
     canonical-url: true
     include-in-header:
       - person-schema.html
+    include-after-body:
+      - snowfall.html
