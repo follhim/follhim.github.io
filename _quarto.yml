@@ -1,8 +1,13 @@
 project:
   type: website
+  render:
+    - "*.qmd"
+    - "news/*.qmd"
+    - "research/*.qmd"
   resources:
     - "google9541c230ce597c09.html"
-    - "_site/cv/*"
+    - "site.js"
+    - "research/scholar.json"
 
 
 website:
@@ -15,27 +20,32 @@ website:
   twitter-card: true
   open-graph: true
   navbar:
-    left:
+    right:
     - href: index.qmd
       text: Home
     - href: research/papers.qmd
       text: Research
-    - href: resource.qmd
-      text: Resources
     - href: about.qmd
       text: About Me
-  comments:
-    giscus:
-      repo: follhim/follhim.github.io
-      theme: dark
+  page-footer:
+    border: false
+    left: "University of Illinois Urbana-Champaign"
+    right: "[Email](mailto:seungju7@illinois.edu) [Google Scholar](https://scholar.google.com/citations?user=JWNJV9UAAAAJ&hl) [ResearchGate](https://www.researchgate.net/profile/Seungju-Kim-11) [LinkedIn](https://www.linkedin.com/in/kimseungju/) [Substack](https://follhim.substack.com/) [GitHub](https://github.com/follhim)"
 
 format:
   html:
     # page-layout: full
     toc: true
     theme: superhero
+    css: styles.css
     canonical-url: true
     include-in-header:
       - person-schema.html
+      - text: |
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&family=Red+Hat+Text:ital,wght@0,400;0,500;0,600;1,400&display=swap">
     include-after-body:
       - snowfall.html
+      - text: |
+          <script src="/site.js"></script>

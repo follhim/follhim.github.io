@@ -139,7 +139,7 @@
   doi: "10.1177/0034673X251336459"
   # pubopen: "https://journal.com/open/article123"  # Open access version
   pubclosed: "https://doi.org/10.1177/0034673X251336459"     # Publisher version (if not open access)
-  pdf: "Shttps://www.researchgate.net/profile/Seungju-Kim-11/publication/392097181_Contrasting_Experiences_Gender_Disparities_in_Spirituality_Character_Strengths_Mental_Health_and_Social_Justice_Among_Next-Generation_Religious_Leaders/links/6838a26cc33afe388ac7f727/Contrasting-Experiences-Gender-Disparities-in-Spirituality-Character-Strengths-Mental-Health-and-Social-Justice-Among-Next-Generation-Religious-Leaders.pdf"   # Direct PDF link
+  pdf: "https://www.researchgate.net/profile/Seungju-Kim-11/publication/392097181_Contrasting_Experiences_Gender_Disparities_in_Spirituality_Character_Strengths_Mental_Health_and_Social_Justice_Among_Next-Generation_Religious_Leaders/links/6838a26cc33afe388ac7f727/Contrasting-Experiences-Gender-Disparities-in-Spirituality-Character-Strengths-Mental-Health-and-Social-Justice-Among-Next-Generation-Religious-Leaders.pdf"   # Direct PDF link
   # appendix: "https://journal.com/appendix123"     # Supplementary materials
   # dataverse: "https://dataverse.harvard.edu/dataset.xhtml?id=123"  # Dataverse repository
   preprint: "https://doi.org/10.31234/osf.io/mqwg9"

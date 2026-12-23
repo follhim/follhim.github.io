@@ -1,201 +1,74 @@
 ---
-title: "Seungju Kim"
 pagetitle: "About Me"
-about:
-  id: about-bio
-  template: jolla
-  image: images/headshot.png
-  image-title: "Seungju Kim"
-  links:
-    - text: "{{< iconify fluent:mail-48-filled height=35px width=35px >}}"
-      href: mailto:seungju7@illinois.edu
-    - text: "{{< iconify academicons:google-scholar height=35px width=35px >}}"
-      href: https://scholar.google.com/citations?user=JWNJV9UAAAAJ&hl
-    - text: "{{< iconify la:researchgate height=35px width=35px >}}"
-      href: https://www.researchgate.net/profile/Seungju-Kim-11
-    - text: "{{< iconify ion:logo-linkedin height=35px width=35px >}}"
-      href: https://www.linkedin.com/in/kimseungju/
-    - text: "{{< iconify mingcute:substack-fill height=35px width=35px >}}"
-      href: https://follhim.substack.com/
-    - text: "{{< iconify octicon:mark-github-16 height=35px width=35px >}}"
-      href: https://github.com/follhim
+image: images/headshot.png
 comments: false
-format:
-  html:
-    css: styles.css
-    include-in-header:
-      text: |
-        <style>
-        .edu-timeline {
-          position: relative;
-          padding-left: 2rem;
-          margin: 1.5rem 0 2rem;
-          border-left: 2px solid #FF6B35;
-        }
-        .edu-item {
-          position: relative;
-          margin-bottom: 1rem;
-          display: flex;
-          flex-direction: column;
-          gap: 0.15rem;
-        }
-        .edu-item::before {
-          content: '';
-          position: absolute;
-          left: -2.4rem;
-          top: 0.4rem;
-          width: 12px;
-          height: 12px;
-          border-radius: 50%;
-          background-color: #FF6B35;
-          border: 2px solid #0d1b2a;
-          box-shadow: 0 0 0 2px #FF6B35;
-        }
-        .edu-year {
-          display: block;
-          font-size: 0.78rem;
-          font-weight: 700;
-          color: #FF6B35;
-          text-transform: uppercase;
-          letter-spacing: 0.08em;
-          margin-bottom: 0.1rem;
-        }
-        .edu-degree {
-          display: block;
-          font-size: 1.1rem;
-          font-weight: 700;
-          color: #ffffff;
-        }
-        .edu-school {
-          display: block;
-          font-size: 0.95rem;
-          color: #a8b2be;
-        }
-        .edu-detail {
-          display: block;
-          font-size: 0.82rem;
-          color: #6c757d;
-          font-style: italic;
-        }
-        </style>
+toc: false
+page-layout: custom
+body-classes: wide-page about-page
 ---
 
-:::{#about-bio .text-center}
-My name is Seungju Kim[^1] and thank you for visiting my personal website  <br> detailing my research interests and work!
+```{=html}
+<section class="band about-top">
+  <img class="portrait" src="images/headshot.png" alt="Seungju Kim">
+  <div>
+    <h1>Seungju Kim</h1>
+    <p class="lead">I am a mental health researcher, <span class="highlight-term">National Science Foundation Graduate Research Fellow</span>, and third-year PhD student in the Clinical/Community Psychology Program at the <span class="highlight-term">University of Illinois</span>.</p>
+    <p><a href="https://www.name-coach.com/seungju-kim">Hear how to pronounce my name</a></p>
+    <nav class="icon-links" aria-label="Profiles and contact">
+  <span class="halo"><i aria-hidden="true"></i><a class="icon-link" href="mailto:seungju7@illinois.edu" title="Email" aria-label="Email"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M4.02 13.747A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.236 5.828L24.002 24.35zM4 16.567V33.75A6.25 6.25 0 0 0 10.25 40h27.5A6.25 6.25 0 0 0 44 33.75V16.646L24.582 26.87a1.25 1.25 0 0 1-1.168-.002z"/></svg></a></span>
+  <span class="halo"><i aria-hidden="true"></i><button type="button" class="icon-link" data-cv title="CV" aria-label="CV"><svg viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M249.18 328.324c-9.788 15.384-19.179 30.434-40.222 45.055c-11.256 7.89-37.164 23.306-73.99 23.306C64.709 396.685 8 345.605 8 255.801c0-78.486 53.345-140.486 128.466-140.486c30.434 0 57.474 10.521 77.387 26.304c18.414 14.65 27.038 29.304 34.563 42.456l-52.58 26.273c-3.762-8.626-8.29-17.649-19.913-27.406c-12.784-10.155-25.54-13.152-36.46-13.152c-42.821 0-65.364 39.825-65.364 84.145c0 58.238 29.7 87.143 65.364 87.143c34.563 0 48.48-24.042 57.474-39.426zm184.194-204.75H504l-92.037 265.22h-67.597l-90.904-265.22h70.625l54.843 188.6z"/></svg></button></span>
+  <span class="halo"><i aria-hidden="true"></i><a class="icon-link" href="https://scholar.google.com/citations?user=JWNJV9UAAAAJ&amp;hl" title="Google Scholar" aria-label="Google Scholar"><svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M343.759 106.662V79.43L363.524 64h-213.89L20.476 176.274h85.656a82 82 0 0 0-.219 6.225c0 20.845 7.22 38.087 21.672 51.861c14.453 13.797 32.252 20.648 53.327 20.648c4.923 0 9.75-.368 14.438-1.024c-2.907 6.5-4.374 12.523-4.374 18.142c0 9.875 4.499 20.43 13.467 31.642c-39.234 2.67-68.061 9.732-86.437 21.163c-10.531 6.5-19 14.704-25.39 24.531c-6.391 9.9-9.578 20.515-9.578 31.962c0 9.648 2.062 18.336 6.219 26.062c4.156 7.726 9.578 14.07 16.312 18.984c6.718 4.968 14.469 9.101 23.219 12.469c8.734 3.344 17.406 5.718 26.061 7.062A167 167 0 0 0 180.555 448c13.469 0 26.953-1.734 40.547-5.187c13.562-3.485 26.28-8.642 38.171-15.493c11.86-6.805 21.515-16.086 28.922-27.718c7.39-11.68 11.094-24.805 11.094-39.336c0-11.016-2.25-21.039-6.75-30.14c-4.468-9.073-9.938-16.542-16.452-22.345c-6.501-5.813-13-11.155-19.516-15.968c-6.5-4.845-12-9.75-16.468-14.813c-4.485-5.046-6.735-10.054-6.735-14.984c0-4.921 1.734-9.672 5.216-14.265c3.455-4.61 7.674-9.048 12.61-13.306c4.937-4.25 9.875-8.968 14.796-14.133c4.922-5.147 9.141-11.827 12.61-20.008c3.485-8.18 5.203-17.445 5.203-27.757c0-13.453-2.547-24.46-7.547-33.314c-.594-1.022-1.218-1.803-1.875-3.022l56.907-46.672v17.119c-7.393.93-6.624 5.345-6.624 10.635V245.96c0 5.958 4.875 10.834 10.834 10.834h3.989c5.958 0 10.833-4.875 10.833-10.834V117.293c0-5.277.778-9.688-6.561-10.63m-107.36 222.48c1.14.75 3.704 2.78 7.718 6.038c4.05 3.243 6.797 5.695 8.266 7.414a444 444 0 0 1 6.376 7.547c2.813 3.375 4.718 6.304 5.718 8.734q1.5 3.717 3.047 8.946a38.3 38.3 0 0 1 1.485 10.562c0 17.048-6.564 29.68-19.656 37.859c-13.125 8.18-28.767 12.274-46.938 12.274c-9.187 0-18.203-1.093-27.063-3.196c-8.843-2.116-17.311-5.336-25.39-9.601c-8.078-4.258-14.577-10.204-19.5-17.797c-4.938-7.64-7.407-16.415-7.407-26.25c0-10.32 2.797-19.29 8.422-26.906c5.594-7.625 12.938-13.391 22.032-17.315c9.063-3.946 18.25-6.742 27.562-8.398a158 158 0 0 1 28.438-2.555c4.47 0 7.936.25 10.405.696c.455.219 3.032 2.07 7.735 5.563c4.704 3.462 7.625 5.595 8.75 6.384zm-3.359-100.579c-7.406 8.86-17.734 13.288-30.953 13.288c-11.86 0-22.298-4.764-31.266-14.312c-9-9.523-15.422-20.328-19.344-32.43c-3.937-12.109-5.906-23.984-5.906-35.648q.002-20.54 10.781-34.976c7.187-9.65 17.5-14.485 30.938-14.485c11.875 0 22.374 5.038 31.437 15.157c9.094 10.085 15.61 21.413 19.517 33.968c3.922 12.54 5.873 24.53 5.873 35.984c0 13.446-3.702 24.61-11.076 33.454z"/></svg></a></span>
+  <span class="halo"><i aria-hidden="true"></i><a class="icon-link" href="https://www.researchgate.net/profile/Seungju-Kim-11" title="ResearchGate" aria-label="ResearchGate"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M5 5v22h22V5zm2 2h18v18H7zm12.164 3.002c-1.283 0-1.723.917-1.723 1.533v1.635c0 .83.453 1.623 1.622 1.623c1.962-.002 1.724-1.487 1.724-2.518h-1.533v.541h.904c0 .805-.377 1.346-1.094 1.346c-.566 0-.892-.49-.892-1.17v-1.357c0-.63.59-.992.992-.992c.717 0 .992.628.992.628l.541-.365s-.263-.904-1.533-.904m-5.58 3.09c-.905 0-2.287.087-3.582.037v.402c.78.151 1.105.075 1.105 1.207v5.532c0 1.144-.326 1.056-1.105 1.207v.416c.377-.013 1.03-.051 1.695-.051c.63 0 1.447.026 1.8.05v-.415c-1.007-.138-1.31-.025-1.31-1.207v-2.338c.34.025.63.023 1.083.023c.855 1.534 1.671 2.68 2.136 3.22c.842 1.019 2.189.869 2.516.718v-.377c-.503-.001-1.007-.34-1.371-.743a16.3 16.3 0 0 1-2.125-2.966c1.132-.277 1.974-1.346 1.974-2.403c0-1.584-1.22-2.312-2.816-2.312m-.264.638c1.182 0 1.885.617 1.885 1.749c0 1.108-.755 1.847-2.012 1.847c-.465 0-.678-.012-1.005-.037v-3.521c.326-.038.754-.038 1.132-.038"/></svg></a></span>
+  <span class="halo"><i aria-hidden="true"></i><a class="icon-link" href="https://www.linkedin.com/in/kimseungju/" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M444.17 32H70.28C49.85 32 32 46.7 32 66.89v374.72C32 461.91 49.85 480 70.28 480h373.78c20.54 0 35.94-18.21 35.94-38.39V66.89C480.12 46.7 464.6 32 444.17 32m-273.3 373.43h-64.18V205.88h64.18ZM141 175.54h-.46c-20.54 0-33.84-15.29-33.84-34.43c0-19.49 13.65-34.42 34.65-34.42s33.85 14.82 34.31 34.42c-.01 19.14-13.31 34.43-34.66 34.43m264.43 229.89h-64.18V296.32c0-26.14-9.34-44-32.56-44c-17.74 0-28.24 12-32.91 23.69c-1.75 4.2-2.22 9.92-2.22 15.76v113.66h-64.18V205.88h64.18v27.77c9.34-13.3 23.93-32.44 57.88-32.44c42.13 0 74 27.77 74 87.64Z"/></svg></a></span>
+  <span class="halo"><i aria-hidden="true"></i><a class="icon-link" href="https://follhim.substack.com/" title="Substack" aria-label="Substack"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 17.151l-6.504 3.717c-.327.16-.673.18-.998-.003c-.319-.179-.479-.511-.498-.865v-8c.022-.383.206-.725.56-.898A1 1 0 0 1 5 11h14c.307.018.583.129.78.375c.149.184.207.392.22.625v8c-.019.354-.179.686-.498.865c-.325.183-.671.163-.998.003Zm7.229-10.125c1.134.265.976 1.905-.229 1.974H5c-.544-.031-1-.431-1-1s.456-.969 1-1h14Zm0-4c1.134.265.976 1.905-.229 1.974H5c-.544-.031-1-.431-1-1s.456-.969 1-1h14Z"/></svg></a></span>
+  <span class="halo"><i aria-hidden="true"></i><a class="icon-link" href="https://github.com/follhim" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656c0-.781.281-1.625.75-2.188c-.203-.515-.172-1.609.063-2.062c.625-.078 1.468.25 1.968.703c.594-.187 1.219-.281 1.985-.281c.765 0 1.39.094 1.953.265c.484-.437 1.344-.765 1.969-.687c.218.422.25 1.515.046 2.047c.5.593.766 1.39.766 2.203c0 1.922-1.453 3.375-3.547 3.64c.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03C16 3.61 12.406 0 7.984 0C3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156c-1.031 0-1.64-.562-2.078-1.609c-.172-.422-.36-.672-.719-.719c-.187-.015-.25-.093-.25-.187c0-.188.313-.328.625-.328c.453 0 .844.281 1.25.86c.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg></a></span>
+</nav>
+    <div id="turnstile-container"></div>
+    <p id="ts-status" role="status"></p>
+  </div>
+</section>
+```
 
-[^1]: Click [here](https://www.name-coach.com/seungju-kim) to learn how to pronounce my name
+::::: {.band .first}
+## Overview
 
-I am a mental health researcher, [National Science Foundation Graduate Research Fellow]{.highlight-term}, and <br> third-year PhD student in Clinical/Community Psychology Program at the [University of Illinois]{.highlight-term}.
-:::
+Seungju Kim is a [National Science Foundation Graduate Research Fellow]{.highlight-term} and doctoral student in Clinical/Community Psychology at the [University of Illinois Urbana-Champaign]{.highlight-term}. His research examines how stigma, religion, and social context shape the mental health of LGBTQ+ people, with particular expertise in longitudinal and latent variable modeling.
 
-<div id="turnstile-container" style="display:none;margin-top:0.5rem;text-align:center;"></div>
-<p id="ts-status" style="font-size:0.875rem;margin-top:0.25rem;min-height:1.2em;text-align:center;"></p>
+Seungju has published multiple peer-reviewed articles in leading journals, including *Psychology of Sexual Orientation and Gender Diversity*, *Suicide and Life-Threatening Behavior*, and *Psychology of Religion and Spirituality*. He regularly presents his work at national conferences, including the American Psychological Association's annual convention, where he chaired a symposium on how religion shapes LGBTQ+ health.
 
-<!-- Turnstile globals: plain script so onTurnstileLoad is reachable -->
-<script>
-  window._tsScriptLoaded = false;
-  window._tsWidgetId     = null;
-  function onTurnstileLoad() { window._tsScriptLoaded = true; }
-</script>
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad" defer></script>
+His own research and training are funded by the [National Science Foundation](https://www.nsfgrfp.org/) and [Louisville Institute]{.highlight-term}. He has also supported research teams led by other investigators, providing data analysis on projects backed by a combined \$4 million in federal and private funding, including grants from the National Institute on Alcohol Abuse and Alcoholism (NIAAA) and the National Institute on Minority Health and Health Disparities (NIMHD). These projects include a national longitudinal study of seminary students and a randomized controlled trial of an online program that reduced alcohol use and dating violence among LGBTQ+ youth. His honors include the Dr. Richard A. Rodriguez Student Travel Award from APA Division 44.
+:::::
 
-<script type="module">
-  const WORKER_URL = 'https://turnstile-verify.follhim.workers.dev';
-
-  async function verifyWithWorker(token) {
-    try {
-      const res = await fetch(`${WORKER_URL}/verify`, {
-        method:  'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body:    JSON.stringify({ token })
-      });
-      return await res.json();
-    } catch (err) {
-      console.error('Worker verification error:', err);
-      return { success: false };
-    }
-  }
-
-  function renderWidget() {
-    const container = document.getElementById('turnstile-container');
-    const status    = document.getElementById('ts-status');
-    if (window._tsWidgetId !== null) return;
-
-    container.style.display = 'block';
-    status.textContent = '';
-
-    window._tsWidgetId = turnstile.render('#turnstile-container', {
-      sitekey:    '0x4AAAAAADNayBUca6pR_5fG',
-      execution:  'render',
-      appearance: 'always',
-      callback: async function(token) {
-        status.textContent = 'Opening your CV…';
-        const data = await verifyWithWorker(token);
-        if (data.success && data.token) {
-          window.location.href = `${WORKER_URL}/redeem?token=${data.token}`;
-          container.style.display = 'none';
-          status.textContent = '';
-          turnstile.remove(window._tsWidgetId);
-          window._tsWidgetId = null;
-        } else {
-          status.textContent = 'Verification failed — please try again.';
-          turnstile.remove(window._tsWidgetId);
-          window._tsWidgetId = null;
-        }
-      },
-      'error-callback': function() {
-        const status = document.getElementById('ts-status');
-        status.textContent = 'Verification error — please try again.';
-        turnstile.remove(window._tsWidgetId);
-        window._tsWidgetId = null;
-      },
-      'expired-callback': function() {
-        turnstile.remove(window._tsWidgetId);
-        window._tsWidgetId = null;
-      }
-    });
-  }
-
-  // Inject CV button directly into .about-links so we own the element
-  document.addEventListener('DOMContentLoaded', function() {
-    const aboutLinks = document.querySelector('.about-links');
-    if (!aboutLinks) return;
-
-    const cvLink = document.createElement('a');
-    cvLink.className = 'about-link';
-    cvLink.title = 'CV';
-    cvLink.innerHTML = '<span class="about-link-text"><iconify-icon icon="academicons:cv" width="35px" height="35px" inline></iconify-icon></span>';
-    aboutLinks.appendChild(cvLink);
-
-    cvLink.addEventListener('click', function(e) {
-      e.preventDefault();
-      const status = document.getElementById('ts-status');
-      if (!window._tsScriptLoaded) {
-        status.textContent = 'Still loading — please try again in a moment.';
-        return;
-      }
-      renderWidget();
-    });
-  });
-</script>
-
-<div style="text-align:left;">
-
-
-## Research Interests
+::::: {.band}
+## Research interests
 
 My research is ultimately informed by my commitment to creating lasting change for the mental and behavioral health of LGBTQ+ people through three lines of research:
 
-1.   I use [longitudinal methods]{.highlight-term} to map the dynamic pathways through which stigma, resilience, and social context accumulate over time to produce mental health disparities among LGBTQ+ individuals.
+:::: {.cards}
+::: {.card-item}
+### Longitudinal methods
 
-2.   I invest in the [meta-scientific infrastructure]{.highlight-term} of LGBTQ+ health research — through systematic review, meta-analysis, and creating software — to strengthen how the field measures, synthesizes, and communicates evidence.
+I use longitudinal methods to map the dynamic pathways through which stigma, resilience, and social context accumulate over time to produce mental health disparities among LGBTQ+ individuals.
+:::
 
-3.  I examine how [religion and spirituality]{.highlight-term} across socioecological levels — from individual beliefs to structural policy — shape mental health for LGBTQ+ individuals, with particular attention to conservative religious contexts.
+::: {.card-item}
+### Meta-scientific infrastructure
 
+I invest in the meta-scientific infrastructure of LGBTQ+ health research — through systematic review, meta-analysis, and creating software — to strengthen how the field measures, synthesizes, and communicates evidence.
+:::
+
+::: {.card-item}
+### Religion and spirituality
+
+I examine how religion and spirituality across socioecological levels — from individual beliefs to structural policy — shape mental health for LGBTQ+ individuals, with particular attention to conservative religious contexts.
+:::
+::::
+:::::
+
+::::: {.band}
 ## Education
 
-::: {.edu-timeline}
-
+:::: {.edu-timeline}
 ::: {.edu-item}
 [2024]{.edu-year}
 [B.A. in Psychology]{.edu-degree}
@@ -209,26 +82,20 @@ My research is ultimately informed by my commitment to creating lasting change f
 [University of Illinois at Urbana-Champaign]{.edu-school}
 :::
 
-::: {.edu-item}
+::: {.edu-item .now}
 [2031 (expected)]{.edu-year}
 [Ph.D. in Clinical/Community Psychology]{.edu-degree}
 [University of Illinois at Urbana-Champaign]{.edu-school}
 :::
+::::
+:::::
 
-:::
-
+::::: {.band .training}
 ## Training
 
-My research is grounded in a deep commitment to the [flourishing of LGBTQ+ people]{.highlight-term}. My training spans the full spectrum of religious and clinical contexts — from conservative evangelical institutions to affirming community settings — reflecting my conviction that achieving health equity for LGBTQ+ people, particularly youth in conservative families and churches, requires building bridges across differences rather than around it.
+Seungju's training spans conservative evangelical institutions and affirming community settings, reflecting his commitment to building bridges across differences to advance health equity for LGBTQ+ people.
 
-Prior to beginning my doctoral studies, I earned my B.A. in Psychology *magna cum laude* from [Wheaton College]{.highlight-term}, where I completed an honors thesis examining psychological well-being in religious mixed-orientation marriages during my junior year. My research training began as a freshman working with Dr. Sandra Rueger, before joining Dr. Mark Yarhouse at the Sexuality and Gender Identity Institute, where I contributed to a national study investigating the complex intersection of faith and LGBTQ+ identities.
+His research career began in 2020, during his first year as an undergraduate at [Wheaton College]{.highlight-term}, when he joined Dr. Sandra Rueger's Youth Risk & Resilience Lab. He then joined Dr. Mark Yarhouse at the Sexuality and Gender Identity Institute, where he worked on a national study of faith and LGBTQ+ identity and completed an honors thesis on religious mixed-orientation marriages. While still an undergraduate, he also began working with Dr. Tyler Lefevor at [Utah State University]{.highlight-term} on scale development and LGBTQ+ mental health, and with Dr. David Wang at [Fuller Theological Seminary]{.highlight-term} on longitudinal modeling.
 
-Expanding my research training before senior year, I established significant external collaborations with leading researchers. At [Utah State University]{.highlight-term}, I worked with Dr. Tyler Lefevor examining the effects of religiousness and spirituality on LGBTQ+ mental health, where I developed skills in psychometric scale development and validation using R's {psych} and {lavaan} packages.
-
-Simultaneously, I joined Dr. David Wang at [Fuller Theological Seminary]{.highlight-term}, analyzing longitudinal data from a $1.9 million study on spiritual formation. This collaboration strengthened my experience in sophisticated longitudinal modeling using R and Mplus, examining complex patterns of change over time.
-
-My quantitative methodological expertise was further enhanced when I was selected for the competitive [NSF-REU Health Equity](https://mhdi.unl.edu/undergraduate-research-programs/nsf-reu-site-community-engaged-training-advancing-health-equity/) summer internship at the [University of Nebraska-Lincoln]{.highlight-term}. Working with Drs. Katie Edwards and Lorey Wheeler on multiple NIH-funded studies examining LGBTQ+ youth and emerging adults, I gained advanced skills for identifying mischievous responders in survey data, regression models, and scale development. I was later recruited as a post-bac research associate at the [UNL methodology and psychometrics center](https://mapacademy.unl.edu/).
-
-Before entering graduate school, I was awarded the [National Science Foundation Graduate Research Fellowship](https://www.nsfgrfp.org/), among one of the only awardees at Wheaton.
-
-</div>
+He was then selected for the [NSF-REU Health Equity](https://mhdi.unl.edu/undergraduate-research-programs/nsf-reu-site-community-engaged-training-advancing-health-equity/) program at the [University of Nebraska-Lincoln]{.highlight-term}, working with Drs. Katie Edwards and Lorey Wheeler on research with LGBTQ+ youth. He was later recruited as a post-baccalaureate research assistant at the university's [methodology and psychometrics center](https://mapacademy.unl.edu/) before beginning his doctoral work with Dr. Nathan Todd.
+:::::

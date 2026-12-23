@@ -10,16 +10,22 @@
   const preview = new URLSearchParams(location.search).get('snow') === 'on';
   if (!preview && !WINTER_MONTHS.includes(new Date().getMonth() + 1)) return;
 
-  const canvas = document.createElement('canvas');
-  canvas.setAttribute('aria-hidden', 'true');
+  // The snow belongs to the page, not the screen: flakes have a place on the page
+  // and scroll with it. To stay light on long pages, the canvas covers only the
+  // part around the visitor and is moved, unnoticed, when they near its edge.
+  const layer = document.createElement('div');
+  layer.setAttribute('aria-hidden', 'true');
   // pointer-events: none keeps links and buttons underneath clickable
-  canvas.style.cssText =
-    'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:1040;';
-  document.body.appendChild(canvas);
+  layer.style.cssText = 'position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1020;';
+  const canvas = document.createElement('canvas');
+  canvas.style.cssText = 'position:absolute;top:0;left:0;width:100%;';
+  layer.appendChild(canvas);
+  document.body.style.position = 'relative';
+  document.body.appendChild(layer);
 
   const ctx = canvas.getContext('2d');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let width = 0, height = 0, flakes = [], frame = null, last = 0;
+  let width = 0, height = 0, top = 0, flakes = [], frame = null, last = 0;
 
   function makeFlake() {
     const depth = Math.random();     // 0 = far away, 1 = close
@@ -36,53 +42,72 @@
   }
 
   function resize() {
-    const oldW = width, oldH = height;
-    width = canvas.clientWidth;
-    height = canvas.clientHeight;
+    const oldW = width, view = window.innerHeight;
+    const newW = layer.clientWidth, newH = view * 2;
+    if (newW === width && newH === height) return;
+    width = newW;
+    height = newH;                   // one screen, plus half a screen above and below
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.style.height = height + 'px';
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    const count = Math.round(Math.min(130, width * height / 11000) * DENSITY);
+    const count = Math.round(Math.min(260, width * height / 11000) * DENSITY);
     flakes.length = Math.min(flakes.length, count);
-    for (const f of flakes) {
-      f.x *= width / (oldW || width);
-      f.y *= height / (oldH || height);
-    }
+    for (const f of flakes) f.x *= width / (oldW || width);
     while (flakes.length < count) flakes.push(makeFlake());
+    place(true);
   }
 
-  function draw(now) {
+  // Keep the canvas around the visible part of the page
+  function place(force) {
+    const view = window.innerHeight, y = window.scrollY;
+    if (!force && y >= top + 40 && y + view <= top + height - 40) return;
+    const next = Math.max(0, Math.round(y - view / 2));
+    if (next === top && !force) return;
+    top = next;
+    canvas.style.transform = 'translateY(' + top + 'px)';
+    paint();
+  }
+
+  function paint() {
+    ctx.clearRect(0, 0, width, height);
+    if (reducedMotion.matches) return;
+    ctx.fillStyle = '#ffffff';
+    for (const f of flakes) {
+      // Page position, repeated every canvas height so there is snow everywhere
+      const y = (((f.y - top) % height) + height) % height;
+      ctx.globalAlpha = f.alpha;
+      ctx.beginPath();
+      ctx.arc(f.x + Math.sin(f.phase) * f.sway, y, f.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  function step(now) {
     const dt = Math.min((now - last) / 1000, 0.05);
     last = now;
-    ctx.clearRect(0, 0, width, height);
-    ctx.fillStyle = '#ffffff';
     for (const f of flakes) {
       f.y += f.fall * dt;
       f.phase += f.rate * dt;
-      if (f.y > height + 5) { f.y = -5; f.x = Math.random() * width; }
-      ctx.globalAlpha = f.alpha;
-      ctx.beginPath();
-      ctx.arc(f.x + Math.sin(f.phase) * f.sway, f.y, f.r, 0, Math.PI * 2);
-      ctx.fill();
     }
-    frame = requestAnimationFrame(draw);
+    paint();
+    frame = requestAnimationFrame(step);
   }
 
   // No snow for visitors who ask their device for less motion; paused in hidden tabs
   function update() {
     cancelAnimationFrame(frame);
-    if (reducedMotion.matches || document.hidden) {
-      ctx.clearRect(0, 0, width, height);
-      return;
-    }
+    paint();
+    if (reducedMotion.matches || document.hidden) return;
     last = performance.now();
-    frame = requestAnimationFrame(draw);
+    frame = requestAnimationFrame(step);
   }
 
   resize();
   update();
+  window.addEventListener('scroll', () => place(false), { passive: true });
   window.addEventListener('resize', resize);
   document.addEventListener('visibilitychange', update);
   reducedMotion.addEventListener('change', update);
