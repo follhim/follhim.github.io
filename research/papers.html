@@ -100,28 +100,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-preprints .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
-      
-      searchColumns: [],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-preprints'] = new List('listing-preprints', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
   </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-4B73YXR349"></script>
 
@@ -161,11 +139,9 @@ gtag('config', 'G-4B73YXR349', { 'anonymize_ip': true});
   ]
 }
 </script>
-<link href="../site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
-<script src="../site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
-<link href="../site_libs/ggiraphjs-0.9.2/girafe.css" rel="stylesheet">
-<script src="../site_libs/ggiraphjs-0.9.2/girafe.js"></script>
-<script src="../site_libs/girafe-binding-0.9.2/girafe.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&amp;family=Red+Hat+Text:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -197,20 +173,19 @@ window.Quarto = {
 };
 </script>
 
-<meta property="og:title" content="Research – Seungju Kim">
-<meta property="og:description" content="Seungju Kim’s research website focusing on modeling the relationship between religiousness/spirituality and health, LGBTQ+ communities, and mental health. Clinical psychology researcher at University of Illinois Urbana-Champaign (UIUC).">
+<link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="Research">
 <meta property="og:image" content="https://follhim.net/images/headshot.png">
 <meta property="og:site_name" content="Seungju Kim">
 <meta property="og:image:height" content="886">
 <meta property="og:image:width" content="874">
-<meta name="twitter:title" content="Research – Seungju Kim">
-<meta name="twitter:description" content="Seungju Kim’s research website focusing on modeling the relationship between religiousness/spirituality and health, LGBTQ+ communities, and mental health. Clinical psychology researcher at University of Illinois Urbana-Champaign (UIUC).">
+<meta name="twitter:title" content="Research">
 <meta name="twitter:image" content="https://follhim.net/images/headshot.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://follhim.net/research/papers.html">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed wide-page fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -225,7 +200,7 @@ window.Quarto = {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="../index.html"> 
 <span class="menu-text">Home</span></a>
@@ -233,10 +208,6 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link active" href="../research/papers.html" aria-current="page"> 
 <span class="menu-text">Research</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../resource.html"> 
-<span class="menu-text">Resources</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../about.html"> 
@@ -251,36 +222,26 @@ window.Quarto = {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar" tabindex="-1">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Research</h1>
 </div>
 
 
-<div class="quarto-title-meta-author">
-  <div class="quarto-title-meta-heading">Author</div>
-  <div class="quarto-title-meta-heading">Affiliation</div>
-  
-    <div class="quarto-title-meta-contents">
-    <p class="author">Seungju Kim <a href="mailto:seungju7@illinois.edu" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0009-0009-5166-9170" class="quarto-title-author-orcid" aria-label="ORCID profile for Seungju Kim"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
-  </div>
-  <div class="quarto-title-meta-contents">
-        <p class="affiliation">
-            University of Illinois, Urbana-Champaign
-          </p>
-      </div>
-  </div>
 
 <div class="quarto-title-meta">
 
-      
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Seungju Kim </p>
+          </div>
+  </div>
+    
   
     
   </div>
@@ -290,1084 +251,248 @@ window.Quarto = {
 </header>
 
 
-<div style="display:flex;justify-content:left;margin-top:1.5rem;margin-bottom:1rem;">
-<button class="btn btn-outline-secondary" id="cv-download-trigger" style="cursor:pointer;border-color:#ffffff;color:#ffffff;">
-<i class="bi bi-file-earmark-pdf"></i> CV
-</button>
-</div>
-<div style="display:flex;align-items:center;flex-wrap:wrap;gap:0.5rem;">
-
-</div>
-<div id="turnstile-container" style="display:none;margin-top:0.5rem;">
-
-</div>
-<p id="ts-status" style="font-size:0.875rem;margin-top:0.25rem;min-height:1.2em;">
-</p>
-<!-- Turnstile globals: plain script so onTurnstileLoad is reachable -->
-<script>
-  window._tsScriptLoaded = false;
-  window._tsWidgetId     = null;
-  function onTurnstileLoad() { window._tsScriptLoaded = true; }
-</script>
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&amp;onload=onTurnstileLoad" defer=""></script>
-<script type="module">
-  document.addEventListener('DOMContentLoaded', function() {
-    const WORKER_URL = 'https://turnstile-verify.follhim.workers.dev';
-
-    async function verifyWithWorker(token) {
-      try {
-        const res = await fetch(`${WORKER_URL}/verify`, {
-          method:  'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body:    JSON.stringify({ token })
-        });
-        const data = await res.json();
-        return data;
-      } catch (err) {
-        console.error('Worker verification error:', err);
-        return { success: false };
-      }
-    }
-
-    function navigateTo(url) {
-      window.location.href = url;
-    }
-
-    const container = document.getElementById('turnstile-container');
-    const status    = document.getElementById('ts-status');
-
-    function renderWidget() {
-      if (window._tsWidgetId !== null) return;
-
-      container.style.display = 'block';
-      status.textContent = '';
-
-      window._tsWidgetId = turnstile.render('#turnstile-container', {
-        sitekey:    '0x4AAAAAADNayBUca6pR_5fG',
-        execution:  'render',
-        appearance: 'always',
-        callback: async function(token) {
-          status.textContent = 'Opening your CV…';
-          const data = await verifyWithWorker(token);
-          if (data.success && data.token) {
-            navigateTo(`${WORKER_URL}/redeem?token=${data.token}`);
-            container.style.display = 'none';
-            status.textContent = '';
-            turnstile.remove(window._tsWidgetId);
-            window._tsWidgetId = null;
-          } else {
-            status.textContent = 'Verification failed — please try again.';
-            turnstile.remove(window._tsWidgetId);
-            window._tsWidgetId = null;
-          }
-        },
-        'error-callback': function() {
-          status.textContent = 'Verification error — please try again.';
-          turnstile.remove(window._tsWidgetId);
-          window._tsWidgetId = null;
-        },
-        'expired-callback': function() {
-          turnstile.remove(window._tsWidgetId);
-          window._tsWidgetId = null;
-        }
-      });
-    }
-
-    document.getElementById('cv-download-trigger').addEventListener('click', function() {
-      if (!window._tsScriptLoaded) {
-        status.textContent = 'Still loading — please try again in a moment.';
-        return;
-      }
-      renderWidget();
-    });
-  });
-</script>
-<div class="cell" data-asis="true">
-<div class="cell-output-display">
-<div class="girafe html-widget html-fill-item" id="htmlwidget-ee2461f7ec314b127f5b" style="width:100%;height:464px;"></div>
-<script type="application/json" data-for="htmlwidget-ee2461f7ec314b127f5b">{"x":{"html":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='svg_e0950647781ea553' viewBox='0 0 864 360'>\n <defs id='svg_e0950647781ea553_defs'>\n  <clipPath id='svg_e0950647781ea553_c1'>\n   <rect x='0' y='0' width='864' height='360'/>\n  <\/clipPath>\n  <clipPath id='svg_e0950647781ea553_c2'>\n   <rect x='52.23' y='46.55' width='800.81' height='259.04'/>\n  <\/clipPath>\n  <clipPath id='svg_e0950647781ea553_c3'>\n   <rect x='5.48' y='5.48' width='426.52' height='334.09'/>\n  <\/clipPath>\n  <clipPath id='svg_e0950647781ea553_c4'>\n   <rect x='432' y='5.48' width='426.52' height='334.09'/>\n  <\/clipPath>\n  <clipPath id='svg_e0950647781ea553_c5'>\n   <rect x='52.23' y='46.55' width='374.29' height='259.04'/>\n  <\/clipPath>\n  <clipPath id='svg_e0950647781ea553_c6'>\n   <rect x='478.75' y='46.55' width='374.29' height='259.04'/>\n  <\/clipPath>\n <\/defs>\n <g id='svg_e0950647781ea553_rootg' class='ggiraph-svg-rootg'>\n  <g clip-path='url(#svg_e0950647781ea553_c1)'>\n   <rect x='0' y='0' width='864' height='360' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>\n   <rect x='0' y='0' width='864' height='360' fill='#0E2638' fill-opacity='1' stroke='none'/>\n  <\/g>\n  <g clip-path='url(#svg_e0950647781ea553_c3)'>\n   <rect x='5.48' y='5.48' width='426.52' height='334.09' fill='#0E2638' fill-opacity='1' stroke='none'/>\n  <\/g>\n  <g clip-path='url(#svg_e0950647781ea553_c4)'>\n   <rect x='432' y='5.48' width='426.52' height='334.09' fill='#0E2638' fill-opacity='1' stroke='none'/>\n  <\/g>\n  <g clip-path='url(#svg_e0950647781ea553_c5)'>\n   <rect x='52.23' y='46.55' width='374.29' height='259.04' fill='#0E2638' fill-opacity='1' stroke='none'/>\n   <rect id='svg_e0950647781ea553_e1' x='69.25' y='228.68' width='9.72' height='56.66' fill='#4A90A4' fill-opacity='1' stroke='none' title='1'/>\n   <rect id='svg_e0950647781ea553_e2' x='69.25' y='147.74' width='136.1' height='56.66' fill='#4A90A4' fill-opacity='1' stroke='none' title='14'/>\n   <rect id='svg_e0950647781ea553_e3' x='69.25' y='66.79' width='340.26' height='56.66' fill='#4A90A4' fill-opacity='1' stroke='none' title='35'/>\n  <\/g>\n  <g clip-path='url(#svg_e0950647781ea553_c1)'>\n   <polyline points='52.23,305.59 52.23,46.55' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <text x='25.07' y='260.66' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>2024<\/text>\n   <text x='25.07' y='179.71' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>2025<\/text>\n   <text x='25.07' y='98.76' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>2026<\/text>\n   <polyline points='52.23,305.59 426.52,305.59' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <text x='66.47' y='317.8' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>0<\/text>\n   <text x='160.9' y='317.8' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>10<\/text>\n   <text x='258.12' y='317.8' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>20<\/text>\n   <text x='355.34' y='317.8' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>30<\/text>\n   <text x='204.36' y='331.47' font-size='9pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'># of Citations<\/text>\n   <text transform='translate(19.71,188.74) rotate(-90.00)' font-size='9pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>Year<\/text>\n   <text x='52.23' y='38.45' font-size='9pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>Total Citations: 50<\/text>\n   <text x='52.23' y='21.16' font-size='10.5pt' font-weight='bold' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>Citation History Over Time<\/text>\n  <\/g>\n  <g clip-path='url(#svg_e0950647781ea553_c6)'>\n   <rect x='478.75' y='46.55' width='374.29' height='259.04' fill='#0E2638' fill-opacity='1' stroke='none'/>\n   <rect id='svg_e0950647781ea553_e4' x='495.77' y='193.73' width='340.26' height='82.42' fill='#7FB069' fill-opacity='1' stroke='none' title='7'/>\n   <rect id='svg_e0950647781ea553_e5' x='495.77' y='75.98' width='194.44' height='82.42' fill='#7FB069' fill-opacity='1' stroke='none' title='4'/>\n  <\/g>\n  <g clip-path='url(#svg_e0950647781ea553_c1)'>\n   <polyline points='478.75,305.59 478.75,46.55' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <text x='451.59' y='238.58' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>2025<\/text>\n   <text x='451.59' y='120.84' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>2026<\/text>\n   <polyline points='478.75,305.59 853.04,305.59' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <text x='492.99' y='317.8' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>0<\/text>\n   <text x='590.2' y='317.8' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>2<\/text>\n   <text x='687.42' y='317.8' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>4<\/text>\n   <text x='784.64' y='317.8' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>6<\/text>\n   <text x='621.87' y='331.47' font-size='9pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'># of Publications<\/text>\n   <text transform='translate(446.23,188.74) rotate(-90.00)' font-size='9pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>Year<\/text>\n   <text x='478.75' y='38.45' font-size='9pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>Total Publications: 11<\/text>\n   <text x='478.75' y='21.16' font-size='10.5pt' font-weight='bold' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>Publications Over Time<\/text>\n   <text x='622.99' y='352.34' font-size='7.5pt' font-family='Helvetica' fill='#EBEBEB' fill-opacity='1'>Data from Google Scholar via SerpApi (2026-12-23)<\/text>\n  <\/g>\n <\/g>\n<\/svg>","js":null,"uid":"svg_e0950647781ea553","ratio":2.4,"settings":{"tooltip":{"css":".tooltip_SVGID_ { padding:5px;background:black;color:white;border-radius:2px;text-align:left; ; position:absolute;pointer-events:none;z-index:999;}","placement":"doc","opacity":0.9,"offx":10,"offy":10,"use_cursor_pos":true,"use_fill":false,"use_stroke":false,"delay_over":200,"delay_out":500},"hover":{"css":".hover_data_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_data_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_data_SVGID_ { fill:orange;stroke:black; }\nline.hover_data_SVGID_, polyline.hover_data_SVGID_ { fill:none;stroke:orange; }\nrect.hover_data_SVGID_, polygon.hover_data_SVGID_, path.hover_data_SVGID_ { fill:orange;stroke:none; }\nimage.hover_data_SVGID_ { stroke:orange; }","reactive":true,"nearest_distance":null},"hover_inv":{"css":""},"hover_key":{"css":".hover_key_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_key_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_key_SVGID_ { fill:orange;stroke:black; }\nline.hover_key_SVGID_, polyline.hover_key_SVGID_ { fill:none;stroke:orange; }\nrect.hover_key_SVGID_, polygon.hover_key_SVGID_, path.hover_key_SVGID_ { fill:orange;stroke:none; }\nimage.hover_key_SVGID_ { stroke:orange; }","reactive":true},"hover_theme":{"css":".hover_theme_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_theme_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_theme_SVGID_ { fill:orange;stroke:black; }\nline.hover_theme_SVGID_, polyline.hover_theme_SVGID_ { fill:none;stroke:orange; }\nrect.hover_theme_SVGID_, polygon.hover_theme_SVGID_, path.hover_theme_SVGID_ { fill:orange;stroke:none; }\nimage.hover_theme_SVGID_ { stroke:orange; }","reactive":true},"select":{"css":".select_data_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_data_SVGID_ { stroke:none;fill:red; }\ncircle.select_data_SVGID_ { fill:red;stroke:black; }\nline.select_data_SVGID_, polyline.select_data_SVGID_ { fill:none;stroke:red; }\nrect.select_data_SVGID_, polygon.select_data_SVGID_, path.select_data_SVGID_ { fill:red;stroke:none; }\nimage.select_data_SVGID_ { stroke:red; }","type":"multiple","only_shiny":true,"selected":[]},"select_inv":{"css":""},"select_key":{"css":".select_key_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_key_SVGID_ { stroke:none;fill:red; }\ncircle.select_key_SVGID_ { fill:red;stroke:black; }\nline.select_key_SVGID_, polyline.select_key_SVGID_ { fill:none;stroke:red; }\nrect.select_key_SVGID_, polygon.select_key_SVGID_, path.select_key_SVGID_ { fill:red;stroke:none; }\nimage.select_key_SVGID_ { stroke:red; }","type":"single","only_shiny":true,"selected":[]},"select_theme":{"css":".select_theme_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_theme_SVGID_ { stroke:none;fill:red; }\ncircle.select_theme_SVGID_ { fill:red;stroke:black; }\nline.select_theme_SVGID_, polyline.select_theme_SVGID_ { fill:none;stroke:red; }\nrect.select_theme_SVGID_, polygon.select_theme_SVGID_, path.select_theme_SVGID_ { fill:red;stroke:none; }\nimage.select_theme_SVGID_ { stroke:red; }","type":"single","only_shiny":true,"selected":[]},"zoom":{"min":1,"max":1,"duration":300,"default_on":false},"toolbar":{"position":"topright","pngname":"diagram","tooltips":null,"fixed":false,"hidden":[],"delay_over":200,"delay_out":500},"sizing":{"rescale":true,"width":1}}},"evals":[],"jsHooks":[]}</script>
-</div>
-</div>
-<section id="published-papers" class="level2">
-<h2 class="anchored" data-anchor-id="published-papers">Published Papers</h2>
-<div id="listing-published" class="quarto-listing quarto-listing-container-custom">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css">
-<!-- Add required scripts for Dimensions and Altmetric badges -->
-<script async="" src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
-<script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
-<!-- Add Iconify for Material Symbols -->
-<script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
-<style>
-  .btn-xs {
-    padding: 1px 5px;
-    font-size: 15px;
-  }
-  .ai-lg {
-    font-size: 1.2em;  /* Adjust as needed */
-  }
-  .citation {
-    margin-bottom: 5px; /* Reduced from 10px to 5px to decrease spacing */
-  }
-  .paper-list {
-    list-style-type: none;
-    padding-left: 0;
-  }
-  .paper-container {
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-    align-items: center; /* Changed from flex-start to center for vertical alignment */
-    margin-bottom: 5px; /* Added to reduce space above the separator */
-  }
-  .paper-content {
-    flex: 1;
-  }
-  .paper-badges {
-    display: flex;
-    flex-direction: row;
-    min-width: 160px;
-    justify-content: center;
-    align-items: center;
-    padding-top: 0; /* Changed from 10px to 0 to align badges */
-  }
-  .badge-container {
-    padding: 0 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  /* Custom button styling for dark themes */
-  .btn-light-outline {
-    color: rgba(255, 255, 255, 0.7);
-    background-color: transparent;
-    border-color: rgba(255, 255, 255, 0.3);
-  }
-  .btn-light-outline:hover {
-    color: #333;
-    background-color: rgba(255, 255, 255, 0.8);
-    border-color: rgba(255, 255, 255, 0.8);
-  }
-  /* Icon color adjustments for dark theme */
-  .bi, .ai {
-    color: rgba(255, 255, 255, 0.7);
-  }
-  .btn-light-outline:hover .bi,
-  .btn-light-outline:hover .ai {
-    color: #333;
-  }
-  /* Make note text visible on dark backgrounds */
-  .text-secondary {
-    color: rgba(255, 255, 255, 0.6) !important;
-  }
-  .note {
-    color: rgba(255, 255, 255, 0.7);
-  }
-  /* New style for smaller gap above horizontal line */
-  hr {
-    margin-top: 10px; /* Reduced margin above the horizontal line */
-    margin-bottom: 10px; /* Kept consistent spacing below */
-  }
-  /* Style for iconify icons to match other icons */
-  .iconify {
-    color: rgba(255, 255, 255, 0.7);
-    font-size: 1.2em;
-    vertical-align: middle;
-  }
-  .btn-light-outline:hover .iconify {
-    color: #333;
-  }
-</style>
-<div class="paper-list">
-  
-    <div data-index="0">
-      <div class="paper-container">
-        <div class="paper-content">
-          <div class="citation">
-            
-            
-            Xu, W., Wheeler, L.A., Littleton, H., <strong>Kim, S.</strong>, Thomas, R., Gardella, G., Scheer, J., Ryan, C., Barba, A., Spitz, C., Chavez, A., &amp; Edwards, K.M. (2026). A Prospective Study Examining the Consequences of Family Rejection for Sexual and Gender Minority Youth.
-            
-              <i>Family Relations</i>.
-            
-            
-              <a href="https://doi.org/10.1111/fare.70286">https://doi.org/10.1111/fare.70286</a>
-            
-          </div>
-          
-          <p class="buttons-container" style="margin-bottom: 0;"> <!-- Added margin-bottom: 0 to reduce space -->
-          
-          
-          
-          
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.1111/fare.70286" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-open-access ai-lg"></i> Open Access
-            </a>
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          </p>
-        </div>
-        
-        
-        <div class="paper-badges">
-          <!-- Dimensions badge -->
-          <div class="badge-container">
-            <span class="__dimensions_badge_embed__" data-doi="10.1111/fare.70286" data-style="small_circle" data-legend="hover-right"></span>
-          </div>
-          
-          <!-- Altmetric badge -->
-          <div class="badge-container">
-            <div style="background-color: white; display: inline-block; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-top: 3px;"> <!-- Added margin-top to lower this badge slightly -->
-              <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1111/fare.70286"></div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
-      <hr>
+<section class="band research-top">
+  <div class="head">
+    <h1>Research</h1>
+    <div>
+      <span class="halo"><i aria-hidden="true"></i><button type="button" class="pill" data-cv="">Open CV</button></span>
+      <div id="turnstile-container"></div>
+      <p id="ts-status" role="status"></p>
     </div>
-  
-    <div data-index="1">
-      <div class="paper-container">
-        <div class="paper-content">
-          <div class="citation">
-            
-            
-            <strong>Kim, S.</strong>, Lefevor, G.T., Miller, C.K., &amp; Jankowski, P.J. (2026). Is Religious Coping a Protective Factor, and for Whom? A Moderation and Subgroup Analysis on Loneliness and Suicide Attempts Among LGBTQ+ Adults Raised as Latter-Day Saints.
-            
-              <i>Suicide and Life-Threatening Behavior</i>.
-            
-            
-              <a href="https://doi.org/10.1111/sltb.70088">https://doi.org/10.1111/sltb.70088</a>
-            
-          </div>
-          
-          <p class="buttons-container" style="margin-bottom: 0;"> <!-- Added margin-bottom: 0 to reduce space -->
-          
-          
-          
-          
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.1111/sltb.70088" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-open-access ai-lg"></i> Open Access
-            </a>
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          </p>
-        </div>
-        
-        
-        <div class="paper-badges">
-          <!-- Dimensions badge -->
-          <div class="badge-container">
-            <span class="__dimensions_badge_embed__" data-doi="10.1111/sltb.70088" data-style="small_circle" data-legend="hover-right"></span>
-          </div>
-          
-          <!-- Altmetric badge -->
-          <div class="badge-container">
-            <div style="background-color: white; display: inline-block; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-top: 3px;"> <!-- Added margin-top to lower this badge slightly -->
-              <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1111/sltb.70088"></div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
-      <hr>
-    </div>
-  
-    <div data-index="2">
-      <div class="paper-container">
-        <div class="paper-content">
-          <div class="citation">
-            
-            
-            <strong>Kim, S.</strong>, Yarhouse, M.A., Zaporozhets, O., Matthews, E., &amp; Matlack, J. (2025). Sexual Attraction and Perceived Relational Insecurity in Sexual Minorities of Mixed Orientation Marriages: Is Religiousness a Risk or Protective Factor?.
-            
-              <i>Contemporary Family Therapy</i>.
-            
-            
-              <a href="https://doi.org/10.1007/s10591-025-09762-y">https://doi.org/10.1007/s10591-025-09762-y</a>
-            
-          </div>
-          
-          <p class="buttons-container" style="margin-bottom: 0;"> <!-- Added margin-bottom: 0 to reduce space -->
-          
-          
-          
-          
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.1007/s10591-025-09762-y" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-open-access ai-lg"></i> Open Access
-            </a>
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          </p>
-        </div>
-        
-        
-        <div class="paper-badges">
-          <!-- Dimensions badge -->
-          <div class="badge-container">
-            <span class="__dimensions_badge_embed__" data-doi="10.1007/s10591-025-09762-y" data-style="small_circle" data-legend="hover-right"></span>
-          </div>
-          
-          <!-- Altmetric badge -->
-          <div class="badge-container">
-            <div style="background-color: white; display: inline-block; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-top: 3px;"> <!-- Added margin-top to lower this badge slightly -->
-              <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s10591-025-09762-y"></div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
-      <hr>
-    </div>
-  
-    <div data-index="3">
-      <div class="paper-container">
-        <div class="paper-content">
-          <div class="citation">
-            
-            
-            <strong>Kim, S.</strong>, &amp; Xu, W. (2025). The State of LGBQ+ Support: Correlates, Predictors, and Congregational Moderators of a National Sample of U.S. Religious Leaders.
-            
-              <i>Sexuality Research and Social Policy</i>.
-            
-            
-              <a href="https://doi.org/10.1007/s13178-025-01192-7">https://doi.org/10.1007/s13178-025-01192-7</a>
-            
-          </div>
-          
-          <p class="buttons-container" style="margin-bottom: 0;"> <!-- Added margin-bottom: 0 to reduce space -->
-          
-          
-          
-          
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.1007/s13178-025-01192-7" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-open-access ai-lg"></i> Open Access
-            </a>
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.31234/osf.io/rc8sh_v3" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-psyarxiv ai-lg"></i> PsyArXiv Preprint 
-            </a> 
-          
-          
-          
-          
-          
-          
-          
-            <a role="button" href="https://osf.io/epdvu" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-osf ai-lg"></i> OSF
-            </a>
-          
-          
-          
-          
-          
-            <a role="button" href="https://osf.io/vy2bc" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-preregistered ai-lg"></i> Preregistration 
-            </a> 
-          
-          
-          
-          </p>
-        </div>
-        
-        
-        <div class="paper-badges">
-          <!-- Dimensions badge -->
-          <div class="badge-container">
-            <span class="__dimensions_badge_embed__" data-doi="10.1007/s13178-025-01192-7" data-style="small_circle" data-legend="hover-right"></span>
-          </div>
-          
-          <!-- Altmetric badge -->
-          <div class="badge-container">
-            <div style="background-color: white; display: inline-block; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-top: 3px;"> <!-- Added margin-top to lower this badge slightly -->
-              <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s13178-025-01192-7"></div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
-      <hr>
-    </div>
-  
-    <div data-index="4">
-      <div class="paper-container">
-        <div class="paper-content">
-          <div class="citation">
-            
-            
-            <strong>Kim, S.</strong>, Jankowski, P.J., Wang, D.C., &amp; Hawkins, H.A. (2025). Patterns of Christian Nationalist Engagement and Connections to Spirituality.
-            
-              <i>Pastoral Psychology</i>.
-            
-            
-              <a href="https://doi.org/10.1007/s11089-025-01241-3">https://doi.org/10.1007/s11089-025-01241-3</a>
-            
-          </div>
-          
-          <p class="buttons-container" style="margin-bottom: 0;"> <!-- Added margin-bottom: 0 to reduce space -->
-          
-          
-          
-          
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.1007/s11089-025-01241-3" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-open-access ai-lg"></i> Open Access
-            </a>
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.31234/osf.io/9xt8r_v2" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-psyarxiv ai-lg"></i> PsyArXiv Preprint 
-            </a> 
-          
-          
-          
-          
-          
-          
-          
-            <a role="button" href="https://osf.io/jnvgs/?view_only=79b25ae9c643488eb80831a339b1f76a" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-osf ai-lg"></i> OSF
-            </a>
-          
-          
-          
-          
-          
-          
-          
-          </p>
-        </div>
-        
-        
-        <div class="paper-badges">
-          <!-- Dimensions badge -->
-          <div class="badge-container">
-            <span class="__dimensions_badge_embed__" data-doi="10.1007/s11089-025-01241-3" data-style="small_circle" data-legend="hover-right"></span>
-          </div>
-          
-          <!-- Altmetric badge -->
-          <div class="badge-container">
-            <div style="background-color: white; display: inline-block; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-top: 3px;"> <!-- Added margin-top to lower this badge slightly -->
-              <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1007/s11089-025-01241-3"></div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
-      <hr>
-    </div>
-  
-    <div data-index="5">
-      <div class="paper-container">
-        <div class="paper-content">
-          <div class="citation">
-            
-            
-            Todd, N.R., Nguyễn, D.M., Blackburn, A.M., La R., &amp; Kim, S. (2025). Linking the religious and social environment to sexual minority mental health.
-            
-              <i>American Journal of Community Psychology</i>.
-            
-            
-              <a href="https://doi.org/10.1002/ajcp.70002">https://doi.org/10.1002/ajcp.70002</a>
-            
-          </div>
-          
-          <p class="buttons-container" style="margin-bottom: 0;"> <!-- Added margin-bottom: 0 to reduce space -->
-          
-          
-          
-          
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.1002/ajcp.70002" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-open-access ai-lg"></i> Open Access
-            </a>
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          </p>
-        </div>
-        
-        
-        <div class="paper-badges">
-          <!-- Dimensions badge -->
-          <div class="badge-container">
-            <span class="__dimensions_badge_embed__" data-doi="10.1002/ajcp.70002" data-style="small_circle" data-legend="hover-right"></span>
-          </div>
-          
-          <!-- Altmetric badge -->
-          <div class="badge-container">
-            <div style="background-color: white; display: inline-block; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-top: 3px;"> <!-- Added margin-top to lower this badge slightly -->
-              <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1002/ajcp.70002"></div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
-      <hr>
-    </div>
-  
-    <div data-index="6">
-      <div class="paper-container">
-        <div class="paper-content">
-          <div class="citation">
-            
-            
-            <strong>Kim, S.</strong>, Wang, D. C., Gin, D.H., Deasy, J.A., &amp; Sandage, S. (2025). Contrasting Experiences: Gender Disparities in Spirituality, Character Strengths, Mental Health, and Social Justice Among Next-Generation Religious Leaders.
-            
-              <i>Review of Religious Research</i>.
-            
-            
-              <a href="https://doi.org/10.1177/0034673X251336459">https://doi.org/10.1177/0034673X251336459</a>
-            
-          </div>
-          
-          <p class="buttons-container" style="margin-bottom: 0;"> <!-- Added margin-bottom: 0 to reduce space -->
-          
-          
-          
-          
-          
-            
-            <a role="button" href="Shttps://www.researchgate.net/profile/Seungju-Kim-11/publication/392097181_Contrasting_Experiences_Gender_Disparities_in_Spirituality_Character_Strengths_Mental_Health_and_Social_Justice_Among_Next-Generation_Religious_Leaders/links/6838a26cc33afe388ac7f727/Contrasting-Experiences-Gender-Disparities-in-Spirituality-Character-Strengths-Mental-Health-and-Social-Justice-Among-Next-Generation-Religious-Leaders.pdf" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="bi bi-file-earmark-pdf ai-lg"></i> PDF 
-            </a> 
-          
-          
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.1177/0034673X251336459" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-closed-access ai-lg"></i> Publisher's Version 
-            </a>
-          
-          
-          
-            <a role="button" href="https://doi.org/10.31234/osf.io/mqwg9" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-psyarxiv ai-lg"></i> PsyArXiv Preprint 
-            </a> 
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          </p>
-        </div>
-        
-        
-        <div class="paper-badges">
-          <!-- Dimensions badge -->
-          <div class="badge-container">
-            <span class="__dimensions_badge_embed__" data-doi="10.1177/0034673X251336459" data-style="small_circle" data-legend="hover-right"></span>
-          </div>
-          
-          <!-- Altmetric badge -->
-          <div class="badge-container">
-            <div style="background-color: white; display: inline-block; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-top: 3px;"> <!-- Added margin-top to lower this badge slightly -->
-              <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1177/0034673X251336459"></div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
-      <hr>
-    </div>
-  
-    <div data-index="7">
-      <div class="paper-container">
-        <div class="paper-content">
-          <div class="citation">
-            
-            
-            Edwards, K. M., Wheeler, L., <strong>Kim, S.</strong>, Miller, G., Napolitano, C., Xu, W., Littleton, H., Gardella, J., Farquhar-Leicester, A., &amp; Chavez, A. (2025). Bystander Helping Intentions in Risky Alcohol Use and Teen Dating Violence Situations Among Sexual and Gender Minority Youth.
-            
-              <i>Journal of Interpersonal Violence</i>.
-            
-            
-              <a href="https://doi.org/10.1177/08862605251329471">https://doi.org/10.1177/08862605251329471</a>
-            
-          </div>
-          
-          <p class="buttons-container" style="margin-bottom: 0;"> <!-- Added margin-bottom: 0 to reduce space -->
-          
-          
-          
-          
-          
-          
-          
-            <a role="button" href="https://journals.sagepub.com/share/5GJ46EGPPVKIGBHBTIBB?target=10.1177/08862605251329471" type="button" class="btn btn-light-outline btn-xs"> 
-              <span class="iconify" data-icon="carbon:view"></span> View Online Free
-            </a>
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.1177/08862605251329471" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-closed-access ai-lg"></i> Publisher's Version 
-            </a>
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          </p>
-        </div>
-        
-        
-        <div class="paper-badges">
-          <!-- Dimensions badge -->
-          <div class="badge-container">
-            <span class="__dimensions_badge_embed__" data-doi="10.1177/08862605251329471" data-style="small_circle" data-legend="hover-right"></span>
-          </div>
-          
-          <!-- Altmetric badge -->
-          <div class="badge-container">
-            <div style="background-color: white; display: inline-block; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-top: 3px;"> <!-- Added margin-top to lower this badge slightly -->
-              <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1177/08862605251329471"></div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
-      <hr>
-    </div>
-  
-    <div data-index="8">
-      <div class="paper-container">
-        <div class="paper-content">
-          <div class="citation">
-            
-            
-            Edwards, K. M., Littleton, H., Gardella, J., Wheeler, L. A., Farquhar-Leicester, A., Xu, W., Spitz, C., Hespe, P., Chavez, A., <strong>Kim, S.</strong>, Choi, D., Allen, M., Camp, E., Ashworth, S., Sharma, M., Girard, J., Higgins, M., Hopfauf, S., &amp; Neighbors, C. (2025). An Online Program for Sexual and Gender Minority Youth Reduces Alcohol Use and Teen Dating Violence: A Randomized Controlled Trial.
-            
-              <i>Journal of Studies on Alcohol and Drugs</i>.
-            
-            
-              <a href="https://doi.org/10.15288/jsad.24-00007">https://doi.org/10.15288/jsad.24-00007</a>
-            
-          </div>
-          
-          <p class="buttons-container" style="margin-bottom: 0;"> <!-- Added margin-bottom: 0 to reduce space -->
-          
-          
-          
-          
-          
-            
-            <a role="button" href="https://drive.google.com/uc?export=download&amp;id=1q02lGcU0Nf6Hj0mVu9Fl2wygBx3SfjlY" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="bi bi-file-earmark-pdf ai-lg"></i> PDF 
-            </a> 
-          
-          
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.15288/jsad.24-00007" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-closed-access ai-lg"></i> Publisher's Version 
-            </a>
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          </p>
-        </div>
-        
-        
-        <div class="paper-badges">
-          <!-- Dimensions badge -->
-          <div class="badge-container">
-            <span class="__dimensions_badge_embed__" data-doi="10.15288/jsad.24-00007" data-style="small_circle" data-legend="hover-right"></span>
-          </div>
-          
-          <!-- Altmetric badge -->
-          <div class="badge-container">
-            <div style="background-color: white; display: inline-block; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-top: 3px;"> <!-- Added margin-top to lower this badge slightly -->
-              <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.15288/jsad.24-00007"></div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
-      <hr>
-    </div>
-  
-    <div data-index="9">
-      <div class="paper-container">
-        <div class="paper-content">
-          <div class="citation">
-            
-            
-            <strong>Kim, S.</strong>, Lefevor, G.T., &amp; Skidmore, S.J. (2025). Mitigating the Impact of Religiously Based Family Expectations on Depression among Sexual and Gender Minorities: The Role of Authenticity.
-            
-              <i>Journal of Homosexuality</i>.
-            
-            
-              <a href="https://doi.org/10.1080/00918369.2024.2378745">https://doi.org/10.1080/00918369.2024.2378745</a>
-            
-          </div>
-          
-          <p class="buttons-container" style="margin-bottom: 0;"> <!-- Added margin-bottom: 0 to reduce space -->
-          
-          
-          
-          
-          
-            
-            <a role="button" href="https://www.researchgate.net/profile/Seungju-Kim-11/publication/382396728_Mitigating_the_Impact_of_Religiously_Based_Family_Expectations_on_Depression_Among_Sexual_and_Gender_Minorities_The_Role_of_Authenticity/links/66a3d9bdc6e41359a84033c0/Mitigating-the-Impact-of-Religiously-Based-Family-Expectations-on-Depression-Among-Sexual-and-Gender-Minorities-The-Role-of-Authenticity.pdf" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="bi bi-file-earmark-pdf ai-lg"></i> PDF 
-            </a> 
-          
-          
-          
-            <a role="button" href="https://www.tandfonline.com/share/7Z7APPKPZ7S7WZSTUGYU?target=10.1080/00918369.2024.2378745" type="button" class="btn btn-light-outline btn-xs"> 
-              <span class="iconify" data-icon="carbon:view"></span> View Online Free
-            </a>
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.1080/00918369.2024.2378745" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-closed-access ai-lg"></i> Publisher's Version 
-            </a>
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          </p>
-        </div>
-        
-        
-        <div class="paper-badges">
-          <!-- Dimensions badge -->
-          <div class="badge-container">
-            <span class="__dimensions_badge_embed__" data-doi="10.1080/00918369.2024.2378745" data-style="small_circle" data-legend="hover-right"></span>
-          </div>
-          
-          <!-- Altmetric badge -->
-          <div class="badge-container">
-            <div style="background-color: white; display: inline-block; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-top: 3px;"> <!-- Added margin-top to lower this badge slightly -->
-              <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1080/00918369.2024.2378745"></div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
-      <hr>
-    </div>
-  
-    <div data-index="10">
-      <div class="paper-container">
-        <div class="paper-content">
-          <div class="citation">
-            
-            
-            Lefevor, G.T., <strong>Kim, S.</strong>, &amp; Perez-Figueroa, A.M. (2024). How does religiousness influence health among sexual and gender minorities? Evaluating the propositions of the religious/spiritual stress and resilience model.
-            
-              <i>Psychology of Sexual Orientation and Gender Diversity</i>.
-            
-            
-              <a href="https://doi.org/10.1037/sgd0000749">https://doi.org/10.1037/sgd0000749</a>
-            
-          </div>
-          
-          <p class="buttons-container" style="margin-bottom: 0;"> <!-- Added margin-bottom: 0 to reduce space -->
-          
-          
-          
-          
-          
-            
-            <a role="button" href="https://www.researchgate.net/profile/Seungju-Kim-11/publication/382561893_How_Does_Religiousness_Influence_Health_Among_Sexual_and_Gender_Minorities_Evaluating_the_Propositions_of_the_ReligiousSpiritual_Stress_and_Resilience_Model/links/68ba36b99fda29494a1a270a/How-Does-Religiousness-Influence-Health-Among-Sexual-and-Gender-Minorities-Evaluating-the-Propositions-of-the-Religious-Spiritual-Stress-and-Resilience-Model.pdf" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="bi bi-file-earmark-pdf ai-lg"></i> PDF 
-            </a> 
-          
-          
-          
-          
-          
-          
-          
-            <a role="button" href="https://doi.org/10.1037/sgd0000749" type="button" class="btn btn-light-outline btn-xs"> 
-              <i class="ai ai-closed-access ai-lg"></i> Publisher's Version 
-            </a>
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          </p>
-        </div>
-        
-        
-        <div class="paper-badges">
-          <!-- Dimensions badge -->
-          <div class="badge-container">
-            <span class="__dimensions_badge_embed__" data-doi="10.1037/sgd0000749" data-style="small_circle" data-legend="hover-right"></span>
-          </div>
-          
-          <!-- Altmetric badge -->
-          <div class="badge-container">
-            <div style="background-color: white; display: inline-block; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin-top: 3px;"> <!-- Added margin-top to lower this badge slightly -->
-              <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="right" data-doi="10.1037/sgd0000749"></div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
-      <hr>
-    </div>
-  
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-
-
-
+  </div>
+  <!-- site.js draws the bars from research/scholar.json, refreshed on every build -->
+  <div class="charts"></div>
+  <p class="source"></p>
 </section>
-
-<div class="quarto-listing quarto-listing-container-custom" id="listing-preprints">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css">
-<!-- Add required scripts for Dimensions and Altmetric badges -->
-<script async="" src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
-<script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
-<!-- Add Iconify for Material Symbols -->
-<script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
-<style>
-  .btn-xs {
-    padding: 1px 5px;
-    font-size: 15px;
-  }
-  .ai-lg {
-    font-size: 1.2em;  /* Adjust as needed */
-  }
-  .citation {
-    margin-bottom: 5px; /* Reduced from 10px to 5px to decrease spacing */
-  }
-  .paper-list {
-    list-style-type: none;
-    padding-left: 0;
-  }
-  .paper-container {
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-    align-items: center; /* Changed from flex-start to center for vertical alignment */
-    margin-bottom: 5px; /* Added to reduce space above the separator */
-  }
-  .paper-content {
-    flex: 1;
-  }
-  .paper-badges {
-    display: flex;
-    flex-direction: row;
-    min-width: 160px;
-    justify-content: center;
-    align-items: center;
-    padding-top: 0; /* Changed from 10px to 0 to align badges */
-  }
-  .badge-container {
-    padding: 0 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  /* Custom button styling for dark themes */
-  .btn-light-outline {
-    color: rgba(255, 255, 255, 0.7);
-    background-color: transparent;
-    border-color: rgba(255, 255, 255, 0.3);
-  }
-  .btn-light-outline:hover {
-    color: #333;
-    background-color: rgba(255, 255, 255, 0.8);
-    border-color: rgba(255, 255, 255, 0.8);
-  }
-  /* Icon color adjustments for dark theme */
-  .bi, .ai {
-    color: rgba(255, 255, 255, 0.7);
-  }
-  .btn-light-outline:hover .bi,
-  .btn-light-outline:hover .ai {
-    color: #333;
-  }
-  /* Make note text visible on dark backgrounds */
-  .text-secondary {
-    color: rgba(255, 255, 255, 0.6) !important;
-  }
-  .note {
-    color: rgba(255, 255, 255, 0.7);
-  }
-  /* New style for smaller gap above horizontal line */
-  hr {
-    margin-top: 10px; /* Reduced margin above the horizontal line */
-    margin-bottom: 10px; /* Kept consistent spacing below */
-  }
-  /* Style for iconify icons to match other icons */
-  .iconify {
-    color: rgba(255, 255, 255, 0.7);
-    font-size: 1.2em;
-    vertical-align: middle;
-  }
-  .btn-light-outline:hover .iconify {
-    color: #333;
-  }
-</style>
+<div class="band">
+<div class="papers-head">
+  <h2>Published papers</h2>
+  <div class="filters" role="group" aria-label="Filter papers"></div>
+</div>
+<div id="listing-published" class="quarto-listing quarto-listing-container-custom">
 <div class="paper-list">
-  
+
+  <article class="row-item paper" data-year="2026" data-first="false" data-index="0">
+    <p class="when">2026</p>
+    <div class="what">
+      <h3><a href="https://doi.org/10.1111/fare.70286">A Prospective Study Examining the Consequences of Family Rejection for Sexual and Gender Minority Youth</a></h3>
+      <p>Xu, W., Wheeler, L.A., Littleton, H., <strong>Kim, S.</strong>, Thomas, R., Gardella, G., Scheer, J., Ryan, C., Barba, A., Spitz, C., Chavez, A., &amp; Edwards, K.M.</p>
+      <p class="journal">Family Relations</p>
+      <p class="links">
+      <a href="https://doi.org/10.1111/fare.70286"><i class="ai ai-open-access" aria-hidden="true"></i><span class="tip">Open Access</span></a>
+      </p>
+      
+    </div>
+    
+    <div class="badges">
+      <span class="__dimensions_badge_embed__" data-doi="10.1111/fare.70286" data-style="small_circle" data-legend="hover-left" data-hide-zero-citations="true"></span>
+      <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1111/fare.70286"></div>
+    </div>
+    
+  </article>
+
+  <article class="row-item paper" data-year="2026" data-first="true" data-index="1">
+    <p class="when">2026</p>
+    <div class="what">
+      <h3><a href="https://doi.org/10.1111/sltb.70088">Is Religious Coping a Protective Factor, and for Whom? A Moderation and Subgroup Analysis on Loneliness and Suicide Attempts Among LGBTQ+ Adults Raised as Latter-Day Saints</a></h3>
+      <p><strong>Kim, S.</strong>, Lefevor, G.T., Miller, C.K., &amp; Jankowski, P.J.</p>
+      <p class="journal">Suicide and Life-Threatening Behavior</p>
+      <p class="links">
+      <a href="https://doi.org/10.1111/sltb.70088"><i class="ai ai-open-access" aria-hidden="true"></i><span class="tip">Open Access</span></a>
+      </p>
+      
+    </div>
+    
+    <div class="badges">
+      <span class="__dimensions_badge_embed__" data-doi="10.1111/sltb.70088" data-style="small_circle" data-legend="hover-left" data-hide-zero-citations="true"></span>
+      <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1111/sltb.70088"></div>
+    </div>
+    
+  </article>
+
+  <article class="row-item paper" data-year="2025" data-first="true" data-index="2">
+    <p class="when">2025</p>
+    <div class="what">
+      <h3><a href="https://doi.org/10.1007/s10591-025-09762-y">Sexual Attraction and Perceived Relational Insecurity in Sexual Minorities of Mixed Orientation Marriages: Is Religiousness a Risk or Protective Factor?</a></h3>
+      <p><strong>Kim, S.</strong>, Yarhouse, M.A., Zaporozhets, O., Matthews, E., &amp; Matlack, J.</p>
+      <p class="journal">Contemporary Family Therapy</p>
+      <p class="links">
+      <a href="https://doi.org/10.1007/s10591-025-09762-y"><i class="ai ai-open-access" aria-hidden="true"></i><span class="tip">Open Access</span></a>
+      </p>
+      
+    </div>
+    
+    <div class="badges">
+      <span class="__dimensions_badge_embed__" data-doi="10.1007/s10591-025-09762-y" data-style="small_circle" data-legend="hover-left" data-hide-zero-citations="true"></span>
+      <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1007/s10591-025-09762-y"></div>
+    </div>
+    
+  </article>
+
+  <article class="row-item paper" data-year="2025" data-first="true" data-index="3">
+    <p class="when">2025</p>
+    <div class="what">
+      <h3><a href="https://doi.org/10.1007/s13178-025-01192-7">The State of LGBQ+ Support: Correlates, Predictors, and Congregational Moderators of a National Sample of U.S. Religious Leaders</a></h3>
+      <p><strong>Kim, S.</strong>, &amp; Xu, W.</p>
+      <p class="journal">Sexuality Research and Social Policy</p>
+      <p class="links">
+      <a href="https://doi.org/10.1007/s13178-025-01192-7"><i class="ai ai-open-access" aria-hidden="true"></i><span class="tip">Open Access</span></a><a href="https://doi.org/10.31234/osf.io/rc8sh_v3"><i class="ai ai-psyarxiv" aria-hidden="true"></i><span class="tip">Preprint</span></a><a href="https://osf.io/epdvu"><i class="ai ai-osf" aria-hidden="true"></i><span class="tip">OSF Project</span></a><a href="https://osf.io/vy2bc"><i class="ai ai-preregistered" aria-hidden="true"></i><span class="tip">Preregistration</span></a>
+      </p>
+      
+    </div>
+    
+    <div class="badges">
+      <span class="__dimensions_badge_embed__" data-doi="10.1007/s13178-025-01192-7" data-style="small_circle" data-legend="hover-left" data-hide-zero-citations="true"></span>
+      <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1007/s13178-025-01192-7"></div>
+    </div>
+    
+  </article>
+
+  <article class="row-item paper" data-year="2025" data-first="true" data-index="4">
+    <p class="when">2025</p>
+    <div class="what">
+      <h3><a href="https://doi.org/10.1007/s11089-025-01241-3">Patterns of Christian Nationalist Engagement and Connections to Spirituality</a></h3>
+      <p><strong>Kim, S.</strong>, Jankowski, P.J., Wang, D.C., &amp; Hawkins, H.A.</p>
+      <p class="journal">Pastoral Psychology</p>
+      <p class="links">
+      <a href="https://doi.org/10.1007/s11089-025-01241-3"><i class="ai ai-open-access" aria-hidden="true"></i><span class="tip">Open Access</span></a><a href="https://doi.org/10.31234/osf.io/9xt8r_v2"><i class="ai ai-psyarxiv" aria-hidden="true"></i><span class="tip">Preprint</span></a><a href="https://osf.io/jnvgs/?view_only=79b25ae9c643488eb80831a339b1f76a"><i class="ai ai-osf" aria-hidden="true"></i><span class="tip">OSF Project</span></a>
+      </p>
+      
+    </div>
+    
+    <div class="badges">
+      <span class="__dimensions_badge_embed__" data-doi="10.1007/s11089-025-01241-3" data-style="small_circle" data-legend="hover-left" data-hide-zero-citations="true"></span>
+      <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1007/s11089-025-01241-3"></div>
+    </div>
+    
+  </article>
+
+  <article class="row-item paper" data-year="2025" data-first="false" data-index="5">
+    <p class="when">2025</p>
+    <div class="what">
+      <h3><a href="https://doi.org/10.1002/ajcp.70002">Linking the religious and social environment to sexual minority mental health</a></h3>
+      <p>Todd, N.R., Nguyễn, D.M., Blackburn, A.M., La R., &amp; <strong>Kim, S.</strong></p>
+      <p class="journal">American Journal of Community Psychology</p>
+      <p class="links">
+      <a href="https://doi.org/10.1002/ajcp.70002"><i class="ai ai-open-access" aria-hidden="true"></i><span class="tip">Open Access</span></a>
+      </p>
+      
+    </div>
+    
+    <div class="badges">
+      <span class="__dimensions_badge_embed__" data-doi="10.1002/ajcp.70002" data-style="small_circle" data-legend="hover-left" data-hide-zero-citations="true"></span>
+      <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1002/ajcp.70002"></div>
+    </div>
+    
+  </article>
+
+  <article class="row-item paper" data-year="2025" data-first="true" data-index="6">
+    <p class="when">2025</p>
+    <div class="what">
+      <h3><a href="https://doi.org/10.1177/0034673X251336459">Contrasting Experiences: Gender Disparities in Spirituality, Character Strengths, Mental Health, and Social Justice Among Next-Generation Religious Leaders</a></h3>
+      <p><strong>Kim, S.</strong>, Wang, D. C., Gin, D.H., Deasy, J.A., &amp; Sandage, S.</p>
+      <p class="journal">Review of Religious Research</p>
+      <p class="links">
+      <a href="https://doi.org/10.1177/0034673X251336459"><i class="ai ai-closed-access" aria-hidden="true"></i><span class="tip">Journal Version</span></a><a href="https://www.researchgate.net/profile/Seungju-Kim-11/publication/392097181_Contrasting_Experiences_Gender_Disparities_in_Spirituality_Character_Strengths_Mental_Health_and_Social_Justice_Among_Next-Generation_Religious_Leaders/links/6838a26cc33afe388ac7f727/Contrasting-Experiences-Gender-Disparities-in-Spirituality-Character-Strengths-Mental-Health-and-Social-Justice-Among-Next-Generation-Religious-Leaders.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i><span class="tip">Postprint</span></a><a href="https://doi.org/10.31234/osf.io/mqwg9"><i class="ai ai-psyarxiv" aria-hidden="true"></i><span class="tip">Preprint</span></a>
+      </p>
+      
+    </div>
+    
+    <div class="badges">
+      <span class="__dimensions_badge_embed__" data-doi="10.1177/0034673X251336459" data-style="small_circle" data-legend="hover-left" data-hide-zero-citations="true"></span>
+      <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1177/0034673X251336459"></div>
+    </div>
+    
+  </article>
+
+  <article class="row-item paper" data-year="2025" data-first="false" data-index="7">
+    <p class="when">2025</p>
+    <div class="what">
+      <h3><a href="https://doi.org/10.1177/08862605251329471">Bystander Helping Intentions in Risky Alcohol Use and Teen Dating Violence Situations Among Sexual and Gender Minority Youth</a></h3>
+      <p>Edwards, K. M., Wheeler, L., <strong>Kim, S.</strong>, Miller, G., Napolitano, C., Xu, W., Littleton, H., Gardella, J., Farquhar-Leicester, A., &amp; Chavez, A.</p>
+      <p class="journal">Journal of Interpersonal Violence</p>
+      <p class="links">
+      <a href="https://doi.org/10.1177/08862605251329471"><i class="ai ai-closed-access" aria-hidden="true"></i><span class="tip">Journal Version</span></a>
+      </p>
+      
+    </div>
+    
+    <div class="badges">
+      <span class="__dimensions_badge_embed__" data-doi="10.1177/08862605251329471" data-style="small_circle" data-legend="hover-left" data-hide-zero-citations="true"></span>
+      <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1177/08862605251329471"></div>
+    </div>
+    
+  </article>
+
+  <article class="row-item paper" data-year="2025" data-first="false" data-index="8">
+    <p class="when">2025</p>
+    <div class="what">
+      <h3><a href="https://doi.org/10.15288/jsad.24-00007">An Online Program for Sexual and Gender Minority Youth Reduces Alcohol Use and Teen Dating Violence: A Randomized Controlled Trial</a></h3>
+      <p>Edwards, K. M., Littleton, H., Gardella, J., Wheeler, L. A., Farquhar-Leicester, A., Xu, W., Spitz, C., Hespe, P., Chavez, A., <strong>Kim, S.</strong>, Choi, D., Allen, M., Camp, E., Ashworth, S., Sharma, M., Girard, J., Higgins, M., Hopfauf, S., &amp; Neighbors, C.</p>
+      <p class="journal">Journal of Studies on Alcohol and Drugs</p>
+      <p class="links">
+      <a href="https://doi.org/10.15288/jsad.24-00007"><i class="ai ai-closed-access" aria-hidden="true"></i><span class="tip">Journal Version</span></a><a href="https://drive.google.com/uc?export=download&amp;id=1q02lGcU0Nf6Hj0mVu9Fl2wygBx3SfjlY"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i><span class="tip">Postprint</span></a>
+      </p>
+      
+    </div>
+    
+    <div class="badges">
+      <span class="__dimensions_badge_embed__" data-doi="10.15288/jsad.24-00007" data-style="small_circle" data-legend="hover-left" data-hide-zero-citations="true"></span>
+      <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.15288/jsad.24-00007"></div>
+    </div>
+    
+  </article>
+
+  <article class="row-item paper" data-year="2025" data-first="true" data-index="9">
+    <p class="when">2025</p>
+    <div class="what">
+      <h3><a href="https://doi.org/10.1080/00918369.2024.2378745">Mitigating the Impact of Religiously Based Family Expectations on Depression among Sexual and Gender Minorities: The Role of Authenticity</a></h3>
+      <p><strong>Kim, S.</strong>, Lefevor, G.T., &amp; Skidmore, S.J.</p>
+      <p class="journal">Journal of Homosexuality</p>
+      <p class="links">
+      <a href="https://doi.org/10.1080/00918369.2024.2378745"><i class="ai ai-closed-access" aria-hidden="true"></i><span class="tip">Journal Version</span></a><a href="https://www.researchgate.net/profile/Seungju-Kim-11/publication/382396728_Mitigating_the_Impact_of_Religiously_Based_Family_Expectations_on_Depression_Among_Sexual_and_Gender_Minorities_The_Role_of_Authenticity/links/66a3d9bdc6e41359a84033c0/Mitigating-the-Impact-of-Religiously-Based-Family-Expectations-on-Depression-Among-Sexual-and-Gender-Minorities-The-Role-of-Authenticity.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i><span class="tip">Postprint</span></a>
+      </p>
+      
+    </div>
+    
+    <div class="badges">
+      <span class="__dimensions_badge_embed__" data-doi="10.1080/00918369.2024.2378745" data-style="small_circle" data-legend="hover-left" data-hide-zero-citations="true"></span>
+      <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1080/00918369.2024.2378745"></div>
+    </div>
+    
+  </article>
+
+  <article class="row-item paper" data-year="2024" data-first="false" data-index="10">
+    <p class="when">2024</p>
+    <div class="what">
+      <h3><a href="https://doi.org/10.1037/sgd0000749">How does religiousness influence health among sexual and gender minorities? Evaluating the propositions of the religious/spiritual stress and resilience model</a></h3>
+      <p>Lefevor, G.T., <strong>Kim, S.</strong>, &amp; Perez-Figueroa, A.M.</p>
+      <p class="journal">Psychology of Sexual Orientation and Gender Diversity</p>
+      <p class="links">
+      <a href="https://doi.org/10.1037/sgd0000749"><i class="ai ai-closed-access" aria-hidden="true"></i><span class="tip">Journal Version</span></a><a href="https://www.researchgate.net/profile/Seungju-Kim-11/publication/382561893_How_Does_Religiousness_Influence_Health_Among_Sexual_and_Gender_Minorities_Evaluating_the_Propositions_of_the_ReligiousSpiritual_Stress_and_Resilience_Model/links/68ba36b99fda29494a1a270a/How-Does-Religiousness-Influence-Health-Among-Sexual-and-Gender-Minorities-Evaluating-the-Propositions-of-the-Religious-Spiritual-Stress-and-Resilience-Model.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i><span class="tip">Postprint</span></a>
+      </p>
+      
+    </div>
+    
+    <div class="badges">
+      <span class="__dimensions_badge_embed__" data-doi="10.1037/sgd0000749" data-style="small_circle" data-legend="hover-left" data-hide-zero-citations="true"></span>
+      <div class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1037/sgd0000749"></div>
+    </div>
+    
+  </article>
+
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+</div>
+<script async="" src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async="" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+
+
+
+
+
 <!-- Seasonal snowfall. Runs only in the months listed below, using the visitor's
      date, so it turns itself off in spring and back on next winter.
      Preview it out of season by adding ?snow=on to any page URL. -->
@@ -1380,16 +505,22 @@ window.Quarto = {
   const preview = new URLSearchParams(location.search).get('snow') === 'on';
   if (!preview && !WINTER_MONTHS.includes(new Date().getMonth() + 1)) return;
 
-  const canvas = document.createElement('canvas');
-  canvas.setAttribute('aria-hidden', 'true');
+  // The snow belongs to the page, not the screen: flakes have a place on the page
+  // and scroll with it. To stay light on long pages, the canvas covers only the
+  // part around the visitor and is moved, unnoticed, when they near its edge.
+  const layer = document.createElement('div');
+  layer.setAttribute('aria-hidden', 'true');
   // pointer-events: none keeps links and buttons underneath clickable
-  canvas.style.cssText =
-    'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:1040;';
-  document.body.appendChild(canvas);
+  layer.style.cssText = 'position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1020;';
+  const canvas = document.createElement('canvas');
+  canvas.style.cssText = 'position:absolute;top:0;left:0;width:100%;';
+  layer.appendChild(canvas);
+  document.body.style.position = 'relative';
+  document.body.appendChild(layer);
 
   const ctx = canvas.getContext('2d');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let width = 0, height = 0, flakes = [], frame = null, last = 0;
+  let width = 0, height = 0, top = 0, flakes = [], frame = null, last = 0;
 
   function makeFlake() {
     const depth = Math.random();     // 0 = far away, 1 = close
@@ -1406,53 +537,72 @@ window.Quarto = {
   }
 
   function resize() {
-    const oldW = width, oldH = height;
-    width = canvas.clientWidth;
-    height = canvas.clientHeight;
+    const oldW = width, view = window.innerHeight;
+    const newW = layer.clientWidth, newH = view * 2;
+    if (newW === width && newH === height) return;
+    width = newW;
+    height = newH;                   // one screen, plus half a screen above and below
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.style.height = height + 'px';
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    const count = Math.round(Math.min(130, width * height / 11000) * DENSITY);
+    const count = Math.round(Math.min(260, width * height / 11000) * DENSITY);
     flakes.length = Math.min(flakes.length, count);
-    for (const f of flakes) {
-      f.x *= width / (oldW || width);
-      f.y *= height / (oldH || height);
-    }
+    for (const f of flakes) f.x *= width / (oldW || width);
     while (flakes.length < count) flakes.push(makeFlake());
+    place(true);
   }
 
-  function draw(now) {
+  // Keep the canvas around the visible part of the page
+  function place(force) {
+    const view = window.innerHeight, y = window.scrollY;
+    if (!force && y >= top + 40 && y + view <= top + height - 40) return;
+    const next = Math.max(0, Math.round(y - view / 2));
+    if (next === top && !force) return;
+    top = next;
+    canvas.style.transform = 'translateY(' + top + 'px)';
+    paint();
+  }
+
+  function paint() {
+    ctx.clearRect(0, 0, width, height);
+    if (reducedMotion.matches) return;
+    ctx.fillStyle = '#ffffff';
+    for (const f of flakes) {
+      // Page position, repeated every canvas height so there is snow everywhere
+      const y = (((f.y - top) % height) + height) % height;
+      ctx.globalAlpha = f.alpha;
+      ctx.beginPath();
+      ctx.arc(f.x + Math.sin(f.phase) * f.sway, y, f.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  function step(now) {
     const dt = Math.min((now - last) / 1000, 0.05);
     last = now;
-    ctx.clearRect(0, 0, width, height);
-    ctx.fillStyle = '#ffffff';
     for (const f of flakes) {
       f.y += f.fall * dt;
       f.phase += f.rate * dt;
-      if (f.y > height + 5) { f.y = -5; f.x = Math.random() * width; }
-      ctx.globalAlpha = f.alpha;
-      ctx.beginPath();
-      ctx.arc(f.x + Math.sin(f.phase) * f.sway, f.y, f.r, 0, Math.PI * 2);
-      ctx.fill();
     }
-    frame = requestAnimationFrame(draw);
+    paint();
+    frame = requestAnimationFrame(step);
   }
 
   // No snow for visitors who ask their device for less motion; paused in hidden tabs
   function update() {
     cancelAnimationFrame(frame);
-    if (reducedMotion.matches || document.hidden) {
-      ctx.clearRect(0, 0, width, height);
-      return;
-    }
+    paint();
+    if (reducedMotion.matches || document.hidden) return;
     last = performance.now();
-    frame = requestAnimationFrame(draw);
+    frame = requestAnimationFrame(step);
   }
 
   resize();
   update();
+  window.addEventListener('scroll', () => place(false), { passive: true });
   window.addEventListener('resize', resize);
   document.addEventListener('visibilitychange', update);
   reducedMotion.addEventListener('change', update);
@@ -1935,6 +1085,20 @@ window.Quarto = {
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>University of Illinois Urbana-Champaign</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="mailto:seungju7@illinois.edu">Email</a> <a href="https://scholar.google.com/citations?user=JWNJV9UAAAAJ&amp;hl">Google Scholar</a> <a href="https://www.researchgate.net/profile/Seungju-Kim-11">ResearchGate</a> <a href="https://www.linkedin.com/in/kimseungju/">LinkedIn</a> <a href="https://follhim.substack.com/">Substack</a> <a href="https://github.com/follhim">GitHub</a></p>
+</div>
+  </div>
+</footer>
+<script src="../site.js"></script>
 
 
 
